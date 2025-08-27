@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Spotify Clone",
+    "slug": "spotify-clone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icons/spotify-logo.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icons/spotify-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#121212"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.spotifyclone"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icons/spotify-logo.png",
+        "backgroundColor": "#121212"
+      },
+      "package": "com.yourcompany.spotifyclone"
+    },
+    "web": {
+      "favicon": "./assets/icons/spotify-logo.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
